@@ -1,0 +1,2 @@
+# Drop executable scripts here. One entry point per skill, named after what it does.
+# Example: scripts/generate_model.py
